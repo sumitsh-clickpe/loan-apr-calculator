@@ -7,5 +7,6 @@ Live page: https://sumitsh-clickpe.github.io/loan-apr-calculator/
 - `apr.js`: the maths, with no dependencies
 - `apr.test.mjs`: tests, including RBI's published example. Run `node apr.test.mjs`
 - `index.html`: the page
+- `javascript.html`: how the function works
 
 Made by the team at [ClickPe](https://clickpe.ai/).
